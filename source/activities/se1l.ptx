@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Transcribed by Divyash Maheshwari -->
+<worksheet xml:id="se1l">
+  <title>3.12 Linear Algebra Sample Exam 1L</title>
+
+  <!-- Optional introduction -->
+  <introduction>
+    <p>
+      <em>Work done on scratch paper will not be graded. You don't need to show your work on pages 1 and 2.</em>
+    </p>
+  </introduction>
+
+  <!-- Page 1 -->
+
+<page>
+    <note>
+      <p>
+          <alert>N1)</alert> [0.5 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, last name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, the remaining digits of your GTID: <m>\fbox{9} \fbox{0} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}}</m>
+      </p>
+    </note>
+  <exercise workspace="2in">
+    <statement>
+      <p>
+        This is the first exercise.
+      </p>
+    </statement>
+  </exercise>
+</page>
+</worksheet>
