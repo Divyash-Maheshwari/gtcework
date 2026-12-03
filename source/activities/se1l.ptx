@@ -11,19 +11,177 @@
     </p>
   </introduction>
 
-  <!-- Page 1 -->
-
+<!-- Page 1 -->
 <page>
     <note>
       <p>
-          <alert>N1)</alert> [0.5 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, last name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, the remaining digits of your GTID: <m>\fbox{9} \fbox{0} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}}</m>
+          <alert>N1)</alert> [0.5 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, last name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, the remaining digits of your GTID: <m>\fbox{9} \fbox{0} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>.
       </p>
+      <p><m/></p>
     </note>
-  <exercise workspace="2in">
+  <exercise workspace="0.1in">
     <statement>
       <p>
-        This is the first exercise.
+        (5 points) Indicate whether the situations are <term>possible</term> or <term>impossible</term>.
       </p>
+      <tabular>
+        <col width="76%" />
+        <col width="12%" />
+        <col width="12%" />
+          <row bottom="minor">
+              <cell><p></p></cell>
+              <cell><p>possible</p></cell>
+              <cell><p>impossible</p></cell>
+          </row>
+          <row>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p>a) <m>A</m> is a <m>4 \times 3</m> matrix with pivots in every row.</p></cell>
+            <cell><p><m>\bigcirc</m></p></cell>
+            <cell><p><m>\bigcirc</m></p></cell>
+          </row>
+          <row>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p>b) A <m>3 \times 3</m> matrix <m>A</m> has two identical rows, but the columns of <m>A</m> are linearly independent.</p></cell>
+            <cell><p><m>\bigcirc</m></p></cell>
+            <cell><p><m>\bigcirc</m></p></cell>
+          </row>
+          <row>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p>c) Matrix <m>A</m> is <m>5 \times 3</m>, and the system <m>A\vec{x} = \vec{b}</m> is consistent for every <m>\vec{b} \in \mathbb{R}^5</m>.</p></cell>
+            <cell><p><m>\bigcirc</m></p></cell>
+            <cell><p><m>\bigcirc</m></p></cell>
+          </row>
+          <row>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p>d) <m>T(\vec{x}) = A\vec{x}</m> is an onto linear transform, <m>A</m> is <m>2 \times 3</m>, and <m>A\vec{x} = \vec{b}</m> is consistent for every <m>\vec{b} \in \mathbb{R}^2</m>.</p></cell>
+            <cell><p><m>\bigcirc</m></p></cell>
+            <cell><p><m>\bigcirc</m></p></cell>
+          </row>
+          <row>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p>e) <m>T(\vec{x}) = A\vec{x}</m> is a one-to-one linear transform, <m>A</m> is <m>3 \times 5</m>, <m>\vec{b}</m> is a vector in the co-domain of the transform, and <m>T(\vec{x}) = \vec{b}</m> has a unique solution.</p></cell>
+            <cell><p><m>\bigcirc</m></p></cell>
+            <cell><p><m>\bigcirc</m></p></cell>
+          </row>
+          <row bottom="minor">
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+      </tabular>
+    </statement>
+  </exercise>
+
+  <exercise workspace="0.25in">
+    <statement>
+      <p>
+        (7 points) Indicate <term>true</term> if the statement is true, otherwise, indicate <term>false</term>.
+      </p>
+      <tabular>
+        <col width="88%"/>
+        <col width="6%"/>
+        <col width="6%"/>
+          <row bottom="minor">
+            <cell><p></p></cell>
+            <cell><p>true</p></cell>
+            <cell><p>false</p></cell>
+          </row>
+          <row>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p>a) The transform <m>T(x_1, x_2, x_2) = (x_1, x_2 + 5, x_3)</m> is a linear transform.</p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p>b) If <m>A</m> is <m>n \times n</m> and for every <m>\vec{b} \in \mathbb{R}^n</m> there is exactly one <m>\vec{x} \in \mathbb{R}^n</m> so that <m>A\vec{x} = \vec{b}</m>, then <m>T_A(\vec{x}) = A\vec{x}</m> is one-to-one.</p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p>c) If <m>A</m> is an <m>m \times n</m> matrix and there is a pivot in every row, then <m>A\vec{x} = \vec{b}</m> is consistent for every <m>\vec{b} \in \mathbb{R}^m</m>.</p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p>d) The columns of a matrix <m>A</m> are linearly independent as long as no column is a scalar multiple of another column in <m>A</m>.</p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p>e) If <m>A</m> is an <m>m \times n</m> matrix and <m>\vec{b}</m> is a linear combination of the columns of <m>A</m>, then the system <m>A\vec{x} = \vec{b}</m> has a solution.</p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p>f) If the system <m>A\vec{x} = \vec{b}</m> has infinitely many solutions, then the system must have at least one free variable.</p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell><p>g) If two matrices have the same number of pivot columns, then they must be row equivalent.</p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+          <row>
+            <cell bottom="minor"><p></p></cell>
+            <cell><p></p></cell>
+            <cell><p></p></cell>
+          </row>
+      </tabular>
     </statement>
   </exercise>
 </page>
