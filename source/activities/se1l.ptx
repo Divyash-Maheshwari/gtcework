@@ -13,12 +13,17 @@
 
 <!-- Page 1 -->
 <page>
-    <note>
-      <p>
-          <alert>N1)</alert> [0.5 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, last name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, the remaining digits of your GTID: <m>\fbox{9} \fbox{0} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>.
-      </p>
+<tabular>
+<col width="100%"/>
+  <row>
+    <cell><p>
+          <term>N1)</term> [0.5 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, last name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, the remaining digits of your GTID: <m>\fbox{9} \fbox{0} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>.
+      </p></cell>
+  </row>
+</tabular>
+      
       <p><m/></p>
-    </note>
+
   <exercise workspace="0.1in">
     <statement>
       <p>
@@ -112,7 +117,7 @@
             <cell><p></p></cell>
           </row>
           <row>
-            <cell><p>a) The transform <m>T(x_1, x_2, x_2) = (x_1, x_2 + 5, x_3)</m> is a linear transform.</p></cell>
+            <cell><p>a) The transform <m>T(x_1, x_2, x_3) = (x_1, x_2 + 5, x_3)</m> is a linear transform.</p></cell>
             <cell><p></p></cell>
             <cell><p></p></cell>
           </row>
@@ -183,6 +188,109 @@
           </row>
       </tabular>
     </statement>
+  </exercise>
+</page>
+
+<!-- Page 2 -->
+<page>
+  
+    <tabular>
+    <col width="100%"/>
+      <row>
+        <cell><p>
+      <term>N2)</term> [0.25 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your last name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, the remaining digits of your GTID: <m>\fbox{9} \fbox{0} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}}</m>
+    </p></cell>
+      </row>
+    </tabular>
+    <p><m/></p>
+ 
+
+  <exercise workspace="0.1in">
+    <statement>
+      <p>
+        (2 points) Suppose <m>A = \begin{pmatrix} 1 &amp; 2 \\ -1 &amp; -2 \end{pmatrix}</m>. In the grids below, sketch a) the span of the columns of <m>A</m> and b) the solution set of <m>A\vec{x} = \vec{0}</m>. You do not need to show your work.
+      </p>
+      <sidebyside widths="4% 32% 4% 32%">  
+          <p> (a) </p>
+          <image width="100%">
+            <prefigure label="se1l-3a" xmlns="https://prefigure.org">
+            <diagram dimensions="(200,200)" margins="5">
+            <coordinates bbox="(-4,-4,4,4)">
+              <grid-axes arrows="1" xlabel="x_1" ylabel="x_2"/>    
+            </coordinates>
+            </diagram>
+            </prefigure>
+          </image>
+
+          <p> (b)</p>
+          <image width="100%">
+            <prefigure label="se1l-3b" xmlns="https://prefigure.org">
+            <diagram dimensions="(200,200)" margins="5">
+            <coordinates bbox="(-4,-4,4,4)">
+              <grid-axes arrows="1" xlabel="x_1" ylabel="x_2"/>    
+            </coordinates>
+            </diagram>
+            </prefigure>
+          </image>
+          </sidebyside>
+    </statement>
+  </exercise>
+
+  <exercise workspace=".1in">
+    <introduction>
+      <p>
+        (7 points) Fill in the blanks. You do not need to justify your reasoning.
+      </p>
+    </introduction>
+    <task>
+      <statement>
+        <p>
+          If <m>A</m> is <m>2 \times 2</m> and <m>T_A(\vec{x}) = A\vec{x}</m> is a linear transform that first reflects points in <m>\mathbb{R}^2</m> through the line <m>x_2 = 0</m>, and then rotates them counterclockwise about the origin by <m>\pi / 2</m> radians, then <m>A = \begin{pmatrix} a_1 &amp; a_2 \\ a_3 &amp; a_4 \end{pmatrix}</m> where <m>a_1 = \fbox{\phantom{\rule{2em}{1.4ex}}}</m>, <m>a_2 = \fbox{\phantom{\rule{2em}{1.4ex}}}</m>, <m>a_3 = \fbox{\phantom{\rule{2em}{1.4ex}}}</m> and <m>a_4 = \fbox{\phantom{\rule{2em}{1.4ex}}}</m>.
+        </p>
+      </statement>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Matrix <m>A</m> is <m>2 \times 3</m>, is in RREF, the equation <m>A\vec{x} = \vec{0}</m> has exactly one free variable, and every entry of <m>A</m> is either <m>0</m> or <m>1</m>. How many different matrices can you construct that meet all of these criteria? <m>\fbox{\phantom{\rule{3em}{1.4ex}}}</m>
+        </p>
+      </statement>
+    </task>
+    <task>
+      <statement>
+        <p>
+          Suppose <m>T(\vec{x})</m> is a linear transform such that <m>T \colon \mathbb{R}^c \to \mathbb{R}^d</m>. If <m>T(\vec{x}) = A\vec{x}</m>, and <m>A</m> is <m>5 \times 7</m>, then <m>c = \fbox{\phantom{\rule{3em}{1.4ex}}}</m>, <m>d = \fbox{\phantom{\rule{3em}{1.4ex}}}</m>.
+        </p>
+      </statement>
+    </task>
+    <task>
+      <statement>
+        <p>
+          <em>Oops! No question for this version. One of these days we need to add a question here.</em>
+        </p>
+      </statement>
+    </task>
+    <task>
+      <statement>
+        <p>
+          If the span of the columns of <m>A = \begin{pmatrix} 1 &amp; 0 &amp; 3 \\ 0 &amp; 4 &amp; 8 \\ 2 &amp; 3 &amp; k \end{pmatrix}</m> is a plane, then <m>k = \fbox{\phantom{\rule{3em}{1.4ex}}}</m>.
+        </p>
+      </statement>
+    </task>
+    <task>
+      <statement>
+        <p>
+          The linear system whose augmented matrix is <m>\left( \begin{array}{cc|c} 2 &amp; 4 &amp; 0 \\ 5 &amp; k &amp; 9 \end{array} \right)</m> is inconsistent when <m>k = \fbox{\phantom{\rule{2em}{1.4ex}}}</m>. The point <m>(2, -1)</m> will be the unique solution to the system when <m>k = \fbox{\phantom{\rule{2em}{1.4ex}}}</m>.
+        </p>
+      </statement>
+    </task>
+    <task workspace="0.5in">
+      <statement>
+        <p>
+          Suppose <m>T(\vec{x})</m> is a linear transform <m>T \colon \mathbb{R}^2 \to \mathbb{R}^2</m>, and <m>\vec{e}_1</m> and <m>\vec{e}_2</m> are the standard vectors in <m>\mathbb{R}^2</m>. If <m>T(\vec{e}_1) = \begin{pmatrix} -1 \\ 2 \end{pmatrix}</m>, <m>T(\vec{e}_2) = \begin{pmatrix} 4 \\ 0 \end{pmatrix}</m>, and <m>\vec{u} = \begin{pmatrix} 3 \\ -1 \end{pmatrix}</m>, then <m>T(\vec{u}) = \begin{pmatrix} a \\ b \end{pmatrix}</m>, where <m>a = \fbox{\phantom{\rule{3em}{1.4ex}}}</m>, <m>b = \fbox{\phantom{\rule{3em}{1.4ex}}}</m>.
+        </p>
+      </statement>
+    </task>
   </exercise>
 </page>
 </worksheet>
