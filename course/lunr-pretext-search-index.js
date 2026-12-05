@@ -451,6 +451,96 @@ var ptx_lunr_docs = [
   "body": "  (2 points) Please show your work for this question.  Determine all values of , if any, so that the span of the vectors is only a plane in . Assume is a real number. Please show your work.      "
 },
 {
+  "id": "se1l",
+  "level": "1",
+  "url": "se1l.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "3.12 Linear Algebra Sample Exam 1L",
+  "body": " 3.12 Linear Algebra Sample Exam 1L     Work done on scratch paper will not be graded. You don't need to show your work on pages 1 and 2.          N1) [0.5 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: , last name: , the remaining digits of your GTID: , the high school you attend: .       (5 points) Indicate whether the situations are possible or impossible .        possible  impossible         a) is a matrix with pivots in every row.           b) A matrix has two identical rows, but the columns of are linearly independent.           c) Matrix is , and the system is consistent for every .           d) is an onto linear transform, is , and is consistent for every .           e) is a one-to-one linear transform, is , is a vector in the co-domain of the transform, and has a unique solution.               (7 points) Indicate true if the statement is true, otherwise, indicate false .        true  false         a) The transform is a linear transform.           b) If is and for every there is exactly one so that , then is one-to-one.           c) If is an matrix and there is a pivot in every row, then is consistent for every .           d) The columns of a matrix are linearly independent as long as no column is a scalar multiple of another column in .           e) If is an matrix and is a linear combination of the columns of , then the system has a solution.           f) If the system has infinitely many solutions, then the system must have at least one free variable.           g) If two matrices have the same number of pivot columns, then they must be row equivalent.                    N2) [0.25 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your last name: , the remaining digits of your GTID: .       (2 points) Suppose . In the grids below, sketch a) the span of the columns of and b) the solution set of . You do not need to show your work.   (a)           (b)                (7 points) Fill in the blanks. You do not need to justify your reasoning.     If is and is a linear transform that first reflects points in through the line , and then rotates them counterclockwise about the origin by radians, then where , , and .      Matrix is , is in RREF, the equation has exactly one free variable, and every entry of is either or . How many different matrices can you construct that meet all of these criteria?       Suppose is a linear transform such that . If , and is , then , .       Oops! No question for this version. One of these days we need to add a question here.       If the span of the columns of is a plane, then .      The linear system whose augmented matrix is is inconsistent when . The point will be the unique solution to the system when .      Suppose is a linear transform , and and are the standard vectors in . If , , and , then , where , .            N3) [0.25 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your last name: , the remaining digits of your GTID: .      2 points) For each of the cases below indicate whether the system has a unique solution (UNIQ), infinitely many solutions (INF), or no solutions (NS). You do not need to show your work.         UNIQ  INF  NS          a) is with pivots in every column, .             b) is with pivots in every row, .             c) is with a pivot in every column, and is not a linear combination of the columns of .             d) is , has only one pivot, and .                       (2 points) For what values of are the vectors linearly dependent? Please show your work.        "
+},
+{
+  "id": "se1l-3-1-2-1-1",
+  "level": "2",
+  "url": "se1l.html#se1l-3-1-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "N1) "
+},
+{
+  "id": "se1l-3-3",
+  "level": "2",
+  "url": "se1l.html#se1l-3-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  (5 points) Indicate whether the situations are possible or impossible .        possible  impossible         a) is a matrix with pivots in every row.           b) A matrix has two identical rows, but the columns of are linearly independent.           c) Matrix is , and the system is consistent for every .           d) is an onto linear transform, is , and is consistent for every .           e) is a one-to-one linear transform, is , is a vector in the co-domain of the transform, and has a unique solution.            "
+},
+{
+  "id": "se1l-3-4",
+  "level": "2",
+  "url": "se1l.html#se1l-3-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  (7 points) Indicate true if the statement is true, otherwise, indicate false .        true  false         a) The transform is a linear transform.           b) If is and for every there is exactly one so that , then is one-to-one.           c) If is an matrix and there is a pivot in every row, then is consistent for every .           d) The columns of a matrix are linearly independent as long as no column is a scalar multiple of another column in .           e) If is an matrix and is a linear combination of the columns of , then the system has a solution.           f) If the system has infinitely many solutions, then the system must have at least one free variable.           g) If two matrices have the same number of pivot columns, then they must be row equivalent.            "
+},
+{
+  "id": "se1l-4-1-2-1-1",
+  "level": "2",
+  "url": "se1l.html#se1l-4-1-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "N2) "
+},
+{
+  "id": "se1l-4-3",
+  "level": "2",
+  "url": "se1l.html#se1l-4-3",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  (2 points) Suppose . In the grids below, sketch a) the span of the columns of and b) the solution set of . You do not need to show your work.   (a)           (b)             "
+},
+{
+  "id": "se1l-4-4",
+  "level": "2",
+  "url": "se1l.html#se1l-4-4",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  (7 points) Fill in the blanks. You do not need to justify your reasoning.     If is and is a linear transform that first reflects points in through the line , and then rotates them counterclockwise about the origin by radians, then where , , and .      Matrix is , is in RREF, the equation has exactly one free variable, and every entry of is either or . How many different matrices can you construct that meet all of these criteria?       Suppose is a linear transform such that . If , and is , then , .       Oops! No question for this version. One of these days we need to add a question here.       If the span of the columns of is a plane, then .      The linear system whose augmented matrix is is inconsistent when . The point will be the unique solution to the system when .      Suppose is a linear transform , and and are the standard vectors in . If , , and , then , where , .    "
+},
+{
+  "id": "se1l-5-1-2-1-1",
+  "level": "2",
+  "url": "se1l.html#se1l-5-1-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "N3) "
+},
+{
+  "id": "se1l-5-2",
+  "level": "2",
+  "url": "se1l.html#se1l-5-2",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  2 points) For each of the cases below indicate whether the system has a unique solution (UNIQ), infinitely many solutions (INF), or no solutions (NS). You do not need to show your work.         UNIQ  INF  NS          a) is with pivots in every column, .             b) is with pivots in every row, .             c) is with a pivot in every column, and is not a linear combination of the columns of .             d) is , has only one pivot, and .                    "
+},
+{
+  "id": "se1l-5-3",
+  "level": "2",
+  "url": "se1l.html#se1l-5-3",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  (2 points) For what values of are the vectors linearly dependent? Please show your work.      "
+},
+{
   "id": "handouts",
   "level": "1",
   "url": "handouts.html",
