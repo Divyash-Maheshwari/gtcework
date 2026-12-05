@@ -13,14 +13,14 @@
 
 <!-- Page 1 -->
 <page>
-<tabular>
-<col width="100%"/>
-  <row>
-    <cell><p>
-          <term>N1)</term> [0.5 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, last name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, the remaining digits of your GTID: <m>\fbox{9} \fbox{0} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>.
-      </p></cell>
-  </row>
-</tabular>
+  <tabular>
+  <col width="100%"/>
+    <row>
+      <cell><p>
+            <term>N1)</term> [0.5 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, last name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, the remaining digits of your GTID: <m>\fbox{9} \fbox{0} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>.
+        </p></cell>
+    </row>
+  </tabular>
       
       <p><m/></p>
 
@@ -198,7 +198,7 @@
     <col width="100%"/>
       <row>
         <cell><p>
-      <term>N2)</term> [0.25 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your last name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, the remaining digits of your GTID: <m>\fbox{9} \fbox{0} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}}</m>
+      <term>N2)</term> [0.25 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your last name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, the remaining digits of your GTID: <m>\fbox{9} \fbox{0} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}}</m>.
     </p></cell>
       </row>
     </tabular>
@@ -291,6 +291,113 @@
         </p>
       </statement>
     </task>
+  </exercise>
+</page>
+
+<!-- Page 3 -->
+<page>
+  <tabular>
+    <col width="100%"/>
+    <row>
+      <cell><p>
+      <term>N3)</term> [0.25 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your last name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, the remaining digits of your GTID: <m>\fbox{9} \fbox{0} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}}</m>.
+    </p></cell>
+    </row>
+  </tabular>
+
+  <exercise>
+    <statement>
+      <p>
+        2 points) For each of the cases below indicate whether the system <m>A\vec{x} = \vec{b}</m> has a unique solution (UNIQ), infinitely many solutions (INF), or no solutions (NS). You do not need to show your work.
+      </p>
+      <tabular>
+        <col width="73%"/>
+        <col width="7%"/>
+        <col width="7%"/>
+        <col width="7%"/>
+        <row bottom="minor">
+          <cell><p></p></cell>
+          <cell><p>UNIQ</p></cell>
+          <cell><p>INF</p></cell>
+          <cell><p>NS</p></cell>
+        </row>
+        <row>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+        </row>
+        <row>
+          <cell><p>a) <m>A</m> is <m>3 \times 3</m> with pivots in every column, <m>\vec{b} \in \mathbb{R}^3</m>.</p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+        </row>
+        <row>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+        </row>
+        <row>
+          <cell><p>b) <m>A</m> is <m>3 \times 4</m> with pivots in every row, <m>\vec{b} \in \mathbb{R}^3</m>.</p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+        </row>
+        <row>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+        </row>
+        <row>
+          <cell><p>c) <m>A</m> is <m>4 \times 3</m> with a pivot in every column, <m>\vec{b} \in \mathbb{R}^4</m> and <m>\vec{b}</m> is not a linear combination of the columns of <m>A</m>.</p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+        </row>
+        <row>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+        </row>
+        <row>
+          <cell><p>d) <m>A</m> is <m>2 \times 2</m>, has only one pivot, and <m>\vec{b} = \vec{0}</m>.</p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+        </row>
+        <row bottom="minor">
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+        </row>
+                <row>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+        </row>
+      </tabular>
+    </statement>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        (2 points) For what values of <m>k</m> are the vectors linearly dependent? Please show your work.
+      </p>
+      <p>
+        <md>
+          v_1 = \begin{pmatrix} 1 \\ 2 \\ 2 \end{pmatrix} \text{, } v_2 = \begin{pmatrix} 2 \\ 1 \\ -3 \end{pmatrix} \text{, } v_3 = \begin{pmatrix} 5 \\ 4 \\ k \end{pmatrix}
+        </md>
+        
+      </p>
+    </statement>
+    
   </exercise>
 </page>
 </worksheet>
