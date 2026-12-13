@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Transcribed in PreTeXt by Divyash Maheshwari -->
+<worksheet>
+  <title>3.2 Year 1 Linear Algebra Exam 2 Version B</title>
+
+  <introduction>
+    <p>
+      <em>Work done on scratch paper will not be graded. You don't need to show your work on pages 1 and 2 unless specified otherwise. Good luck on the exam! You got this!</em>
+    </p>
+  </introduction>
+
+  <!-- Page 1 -->
+<page>
+  <tabular>
+  <col width="100%"/>
+    <row>
+      <cell><p>
+            <term>N1)</term> [0.5 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, last name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, the remaining digits of your GTID: <m>\fbox{9} \fbox{0} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>.
+        </p></cell>
+    </row>
+  </tabular>
+      
+    <p><m/></p>
+
+  <exercise>
+      <statement>
+          <p>
+              (6 points) Indicate <term>true</term> if the statement is <term>true</term> (T), otherwise indicate <term>false</term> (F).
+          </p>
+
+          <tabular>
+            <col width="96%"/>
+            <col width="2%"/>
+            <col width="2%"/>
+
+            <row bottom="minor">
+              <cell><p></p></cell>
+              <cell><p>T</p></cell>
+              <cell><p>F</p></cell>
+            </row>
+            <row>
+              <cell><p></p></cell>
+              <cell><p></p></cell>
+              <cell><p></p></cell>
+            </row>
+            <row>
+              <cell><p>a) If <m>A</m> is <m>n \times n</m> and invertible, then <m>A</m> must be row equivalent to the identity matrix.</p></cell>
+              <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+            </row>
+            <row>
+              <cell><p></p></cell>
+              <cell><p></p></cell>
+              <cell><p></p></cell>
+            </row>
+            <row>
+              <cell><p>b) <m>H = \left\{ \begin{pmatrix} x_1 \\ x_2 \end{pmatrix} \in \mathbb{R}^2 \mid x_1 \geq x_2 \right\}</m> is a subspace.</p></cell>
+              <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+            </row>
+            <row>
+              <cell><p></p></cell>
+              <cell><p></p></cell>
+              <cell><p></p></cell>
+            </row>
+            <row>
+              <cell><p>c) If <m>S</m> is a subspace of <m>\mathbb{R}^n</m>, and <m>U = \{ \vec{v}_1, \vec{v}_2</m> is a basis for <m>S</m>, then <m>V = \{ \vec{v}_1, \vec{v}_1 + \vec{v}_2 \}</m> is also a basis for <m>S</m>.</p></cell>
+              <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+            </row>
+            <row>
+              <cell><p></p></cell>
+              <cell><p></p></cell>
+              <cell><p></p></cell>
+            </row>
+            <row>
+              <cell><p>d) Suppose <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> are <m>2 \times 2</m> matrices, and <m>X</m> and <m>Y</m> are the <m>2 \times 4</m> matrices <m>X = \begin{pmatrix} A &amp; B \end{pmatrix}</m>, <m>Y = \begin{pmatrix} C &amp; D \end{pmatrix}</m>. Then <m>XY^T = C^TA + D^TB</m>.</p></cell>
+              <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+            </row>
+            <row>
+              <cell><p></p></cell>
+              <cell><p></p></cell>
+              <cell><p></p></cell>
+            </row>
+            <row>
+              <cell><p>e) if <m>A</m> is <m>7 \times 5</m> and <m>\text{rank}(A) = 5</m>, then the columns of <m>A</m> are linearly independent.</p></cell>
+              <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+            </row>
+            <row>
+              <cell><p></p></cell>
+              <cell><p></p></cell>
+              <cell><p></p></cell>
+            </row>
+            <row>
+              <cell><p>f) If matrix <m>A</m> is <m>4 \times 3 </m> and <m>\vec{0}</m> is the zero vector in <m>\mathbb{R}^4</m>, then the set of solutions to <m>A\vec{x} = \vec{0}</m> is a subspace of <m>\mathbb{R}^4</m>.</p></cell>
+              <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+            </row>
+            <row bottom="minor">
+              <cell><p></p></cell>
+              <cell><p></p></cell>
+              <cell><p></p></cell>
+            </row>
+            <row>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+        </row>
+      
+          </tabular>
+      </statement>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        (4 points) Indicate whether the situations are <term>possible</term> (POS) or <term>impossible</term> (IMP).
+      </p>
+
+      <tabular>
+          <col width="88%"/>
+          <col width="6%"/>
+          <col width="6%"/>
+        <row bottom="minor">
+          <cell><p></p></cell>
+          <cell><p>POS</p></cell>
+          <cell><p>IMP</p></cell>
+        </row>
+        <row>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+        </row>
+        <row>
+          <cell><p>a) <m>V</m> is a non-empty set of linearly independent vectors in <m>\mathbb{R}^3</m> that form a basis for the null space of an invertible <m>3 \times 3</m> matrix.</p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+        </row>
+        <row>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+        </row>
+        <row>
+          <cell><p>b) <m>A</m>, <m>B</m>, and <m>C</m> are <m>2 \times 2</m> invertible matrices, <m>AB = AC</m>, and <m>B \neq C</m>.</p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+        </row>
+        <row>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+        </row>
+        <row>
+          <cell><p>c) <m>A</m> and <m>B</m> are <m>2 \times 2</m> non-zero matrices, <m>A \neq B</m>, and the product <m>AB</m> is the <m>2 \times 2</m> zero matrix.</p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+        </row>
+        <row>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+        </row>
+        <row>
+          <cell><p>d) Matrix <m>A</m> has dimensions <m>5 \times 7</m>, <m>\text{rank}A = 6</m>, <m>\text{dim}(\text{Null}A) = 1</m>.</p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+          <cell><p><m>\bigcirc</m></p></cell>
+        </row>
+        <row bottom="minor">
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+        </row>
+        <row>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+          <cell><p></p></cell>
+        </row>
+      </tabular>
+    </statement>
+  </exercise>
+
+  <exercise>
+    <statement>
+      <p>
+        (2 points) Suppose <m>H</m> is the subspace <m>\{ \vec{x} \in \mathbb{R}^6 \mid x_1 -2x_4 -x_6 = 0, x_2 - x_3 = 0, x_5 = 0 \}</m>. State a basis for <m>H</m>. You do not need to show your work.
+      </p>
+    </statement>
+  </exercise>
+</page>
+
+</worksheet>

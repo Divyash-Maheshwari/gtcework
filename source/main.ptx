@@ -57,6 +57,7 @@
       <xi:include href="./activities/se1i.ptx"/>
       <xi:include href="./activities/se1j.ptx"/>
       <xi:include href="./activities/se1l.ptx"/>
+      <xi:include href="./activities/e2b.ptx"/>
       <!-- Add more xi:include files here to include them in the main course -->
     </chapter>
 
