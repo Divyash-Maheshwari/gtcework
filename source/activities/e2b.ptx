@@ -16,7 +16,7 @@
   <col width="100%"/>
     <row>
       <cell><p>
-            <term>N1)</term> [0.5 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, last name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, the remaining digits of your GTID: <m>\fbox{9} \fbox{0} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>.
+            <term>N1)</term> (0.5 points) Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, last name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, the remaining digits of your GTID: <m>\fbox{9} \fbox{0} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>.
         </p></cell>
     </row>
   </tabular>
@@ -194,15 +194,13 @@
 
 <!-- page 2 -->
 <page>
-  <tabular>
-    <col width="100%"/>
-      <row>
-        <cell><p>
-      <term>N2)</term> [0.25 points] Fill in the blanks with a dark pen or pencil. Using only capital letters print your last name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, the remaining digits of your GTID: <m>\fbox{9} \fbox{0} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}}</m>.
-    </p></cell>
-      </row>
-    </tabular>
-    <p><m/></p>
+  <exercise>
+    <statement>
+      <p>
+      (0.25 points) Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, last name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, the remaining digits of your GTID: <m>\fbox{9} \fbox{0} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>.
+    </p>
+    </statement>
+  </exercise>
 
   <exercise>
     <introduction>
@@ -263,6 +261,74 @@
       <statement>
         <p>
           <m>A = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 2 \end{pmatrix}</m>, <m>B = \begin{pmatrix} k &amp;  1 \\ 0 &amp; 3 \end{pmatrix}</m>. The values of <m>k</m> such that <m>AB =  BA</m> are <m>k = \fbox{\phantom{\rule{4em}{1.4ex}}}</m>. If there are no such values, you can write NONE.
+        </p>
+      </statement>
+    </task>
+  </exercise>
+</page>
+
+<!-- Page 3 -->
+<page>
+  <exercise>
+    <statement>
+      <p>
+      (0.25 points) Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, last name: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>, the remaining digits of your GTID: <m>\fbox{9} \fbox{0} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}} \fbox{\phantom{9}}</m>, the high school you attend: <m>\fbox{\phantom{\rule{10em}{1.4ex}}}</m>.
+      </p>
+    </statement>
+  </exercise>
+  <exercise workspace="0.5in">
+    <statement>
+      <p>
+        (2 points) Suppose <m>A = \begin{pmatrix} 2 &amp; -1 \\ -2 &amp; 1 \end{pmatrix}</m>. Sketch a) <m>\text{Col}(A^T)</m> b) <m>\text{Null}(A^T)</m> on the grids below. You do not need to show your work.
+      </p>
+      <sidebyside widths="4% 32% 4% 32%">  
+          <p> (a) </p>
+          <image width="100%">
+            <prefigure label="e2b-7a" xmlns="https://prefigure.org">
+            <diagram dimensions="(200,200)" margins="5">
+            <coordinates bbox="(-4,-4,4,4)">
+              <grid-axes arrows="1" xlabel="x_1" ylabel="x_2"/>    
+            </coordinates>
+            </diagram>
+            </prefigure>
+          </image>
+
+          <p> (b)</p>
+          <image width="100%">
+            <prefigure label="e2b-7b" xmlns="https://prefigure.org">
+            <diagram dimensions="(200,200)" margins="5">
+            <coordinates bbox="(-4,-4,4,4)">
+              <grid-axes arrows="1" xlabel="x_1" ylabel="x_2"/>    
+            </coordinates>
+            </diagram>
+            </prefigure>
+          </image>
+          </sidebyside>
+    </statement>
+  </exercise>
+  <exercise>
+    <introduction>
+      <p>
+        (2 points) Matrix <m>A</m> and its echelon form are below. Construct a basis for <m>\text{Col}A</m> and a basis for <m>\text{Null}A</m>.
+      </p>
+      <p>
+        <md>
+          A = \begin{pmatrix} 1 &amp; 0 &amp; -2 &amp; 2 &amp; -19 \\ 1 &amp; 0 &amp; -2 &amp; 2 &amp; -19 \\ 3 &amp; 0 &amp; -6 &amp; 1 &amp; -17 \\ 0 &amp; 0 &amp; 0 &amp; 1 &amp; -8 \end{pmatrix} \sim \begin{pmatrix} 1 &amp; 0 &amp; -2 &amp; 0 &amp; -3 \\ 0 &amp; 0 &amp; 0 &amp; 1 &amp; -8 \\ 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \end{pmatrix}
+        </md>
+        
+      </p>
+    </introduction>
+    <task workspace="2in">
+      <statement>
+        <p>
+          State a basis for <m>\text{Col}A</m>. You do not need to show your work.
+        </p>
+      </statement>
+    </task>
+    <task workspace="2in">
+      <statement>
+        <p>
+          Give a basis for <m>\text{Null}A</m>. You do not need to show your work.
         </p>
       </statement>
     </task>
