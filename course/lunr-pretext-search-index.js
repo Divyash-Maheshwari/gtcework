@@ -541,6 +541,96 @@ var ptx_lunr_docs = [
   "body": "  (2 points) For what values of are the vectors linearly dependent? Please show your work.      "
 },
 {
+  "id": "activities-11",
+  "level": "1",
+  "url": "activities-11.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "3.2 Year 1 Linear Algebra Exam 2 Version B",
+  "body": " 3.2 Year 1 Linear Algebra Exam 2 Version B    Work done on scratch paper will not be graded. You don't need to show your work on pages 1 and 2 unless specified otherwise. Good luck on the exam! You got this!          N1) (0.5 points) Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: , last name: , the remaining digits of your GTID: , the high school you attend: .       (6 points) Indicate true if the statement is true (T), otherwise indicate false (F).        T  F         a) If is and invertible, then must be row equivalent to the identity matrix.           b) is a subspace.           c) If is a subspace of , and is a basis for , then is also a basis for .           d) Suppose , , , are matrices, and and are the matrices , . Then .           e) if is and , then the columns of are linearly independent.           f) If matrix is and is the zero vector in , then the set of solutions to is a subspace of .                    (4 points) Indicate whether the situations are possible (POS) or impossible (IMP).        POS  IMP         a) is a non-empty set of linearly independent vectors in that form a basis for the null space of an invertible matrix.           b) , , and are invertible matrices, , and .           c) and are non-zero matrices, , and the product is the zero matrix.           d) Matrix has dimensions , , .                    (2 points) Suppose is the subspace . State a basis for . You do not need to show your work.         (0.25 points) Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: , last name: , the remaining digits of your GTID: , the high school you attend: .      (8 points) Fill in the blanks. You do not need to show your work.     If has LU factorization , where , and the solution to is , then the solution to , where , .      Suppose , , and are matrices, , and is the line . If the transform rotates vectors clockwise by radians about the origin, then is spanned by where and . Please use numbers for and (not variables).      The dimension of the column space of is .      Matrix is , is spanned by , is the line , then where , , , .      If is and is in RREF, and spans , then . where , , , , , .      Suppose , , , and . The -coordinate vector of is where and .      Suppose and . Then , , , .       , . The values of such that are . If there are no such values, you can write NONE.          (0.25 points) Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: , last name: , the remaining digits of your GTID: , the high school you attend: .      (2 points) Suppose . Sketch a) b) on the grids below. You do not need to show your work.   (a)           (b)                (2 points) Matrix and its echelon form are below. Construct a basis for and a basis for .        State a basis for . You do not need to show your work.      Give a basis for . You do not need to show your work.      "
+},
+{
+  "id": "activities-11-3-1-2-1-1",
+  "level": "2",
+  "url": "activities-11.html#activities-11-3-1-2-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "N1) "
+},
+{
+  "id": "activities-11-3-3",
+  "level": "2",
+  "url": "activities-11.html#activities-11-3-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  (6 points) Indicate true if the statement is true (T), otherwise indicate false (F).        T  F         a) If is and invertible, then must be row equivalent to the identity matrix.           b) is a subspace.           c) If is a subspace of , and is a basis for , then is also a basis for .           d) Suppose , , , are matrices, and and are the matrices , . Then .           e) if is and , then the columns of are linearly independent.           f) If matrix is and is the zero vector in , then the set of solutions to is a subspace of .                 "
+},
+{
+  "id": "activities-11-3-4",
+  "level": "2",
+  "url": "activities-11.html#activities-11-3-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  (4 points) Indicate whether the situations are possible (POS) or impossible (IMP).        POS  IMP         a) is a non-empty set of linearly independent vectors in that form a basis for the null space of an invertible matrix.           b) , , and are invertible matrices, , and .           c) and are non-zero matrices, , and the product is the zero matrix.           d) Matrix has dimensions , , .                 "
+},
+{
+  "id": "activities-11-3-5",
+  "level": "2",
+  "url": "activities-11.html#activities-11-3-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  (2 points) Suppose is the subspace . State a basis for . You do not need to show your work.   "
+},
+{
+  "id": "activities-11-4-1",
+  "level": "2",
+  "url": "activities-11.html#activities-11-4-1",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  (0.25 points) Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: , last name: , the remaining digits of your GTID: , the high school you attend: .   "
+},
+{
+  "id": "activities-11-4-2",
+  "level": "2",
+  "url": "activities-11.html#activities-11-4-2",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  (8 points) Fill in the blanks. You do not need to show your work.     If has LU factorization , where , and the solution to is , then the solution to , where , .      Suppose , , and are matrices, , and is the line . If the transform rotates vectors clockwise by radians about the origin, then is spanned by where and . Please use numbers for and (not variables).      The dimension of the column space of is .      Matrix is , is spanned by , is the line , then where , , , .      If is and is in RREF, and spans , then . where , , , , , .      Suppose , , , and . The -coordinate vector of is where and .      Suppose and . Then , , , .       , . The values of such that are . If there are no such values, you can write NONE.    "
+},
+{
+  "id": "activities-11-5-1",
+  "level": "2",
+  "url": "activities-11.html#activities-11-5-1",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  (0.25 points) Fill in the blanks with a dark pen or pencil. Using only capital letters print your first name: , last name: , the remaining digits of your GTID: , the high school you attend: .   "
+},
+{
+  "id": "activities-11-5-2",
+  "level": "2",
+  "url": "activities-11.html#activities-11-5-2",
+  "type": "Worksheet Exercise",
+  "number": "7",
+  "title": "",
+  "body": "  (2 points) Suppose . Sketch a) b) on the grids below. You do not need to show your work.   (a)           (b)             "
+},
+{
+  "id": "activities-11-5-3",
+  "level": "2",
+  "url": "activities-11.html#activities-11-5-3",
+  "type": "Worksheet Exercise",
+  "number": "8",
+  "title": "",
+  "body": "  (2 points) Matrix and its echelon form are below. Construct a basis for and a basis for .        State a basis for . You do not need to show your work.      Give a basis for . You do not need to show your work.    "
+},
+{
   "id": "handouts",
   "level": "1",
   "url": "handouts.html",
